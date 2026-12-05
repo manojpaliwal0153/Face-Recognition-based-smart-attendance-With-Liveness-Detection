@@ -64,6 +64,6 @@ The integration of face recognition and blink-based liveness detection provides 
 👨‍💻 Author
 Manoj Paliwal
 
-GitHub: manojpaliwal0153
+GitHub: https://github.com/manojpaliwal0153
 
 ⭐ If you find this project useful, don't forget to give it a star!
