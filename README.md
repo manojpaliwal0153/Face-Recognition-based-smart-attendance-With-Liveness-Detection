@@ -1,59 +1,69 @@
-# Face Recognition Based Smart Attendance System
+# Face Recognition Based Smart Attendance System with Liveness Detection
 
-## Project Overview
-This project is a Python-based attendance management system that uses face recognition to identify registered students and automatically mark their attendance.
+## 📌 Project Overview
 
-## Features
-- Face detection and recognition
-- Student registration
-- Blink-based liveness detection
-- Automatic attendance marking
-- CSV attendance records
+The **Face Recognition Based Smart Attendance System with Liveness Detection** is a Python-based application designed to automate the attendance marking process using facial recognition technology.
 
-## Technologies Used
-- Python
-- OpenCV
-- MediaPipe
-- NumPy
-- Machine Learning
+The system captures a person's face through a webcam, identifies registered individuals, and automatically records their attendance with the current date and time.
 
-## Installation
+To improve security and prevent fake attendance, the system also incorporates **Liveness Detection using Blink Detection**, which verifies that the detected face belongs to a real, live person rather than a static photograph.
 
-1. Clone the repository:
+## ✨ Features
 
-```bash
-git clone YOUR_REPOSITORY_URL
-```
+- **Face Detection:** Detects human faces using computer vision techniques.
+- **Face Recognition:** Identifies registered individuals from the stored face dataset.
+- **Liveness Detection:** Uses eye-blink detection to verify the presence of a live person.
+- **Automatic Attendance:** Marks attendance automatically after successful verification.
+- **Duplicate Prevention:** Prevents multiple attendance entries for the same person on the same day.
+- **CSV Attendance Records:** Stores attendance details in CSV files.
+- **Real-Time Webcam Processing:** Performs face detection and recognition through a live camera feed.
+- **User Registration:** Allows new users to register their faces in the dataset.
 
-2. Navigate to the project folder:
+## 🛠️ Technologies Used
 
-```bash
-cd Face-Recognition-Attendance
-```
+- **Programming Language:** Python
+- **Computer Vision:** OpenCV
+- **Numerical Processing:** NumPy
+- **Face Recognition:** LBPH (Local Binary Patterns Histograms)
+- **Liveness Detection:** Eye Blink Detection
+- **Data Storage:** CSV and JSON
+- **Development Environment:** Visual Studio Code
 
-3. Create a virtual environment:
+## ⚙️ How It Works
 
-```bash
-python -m venv .venv
-```
+1. **Face Registration:** Captures and stores face samples of registered users.
+2. **Face Detection:** Detects faces in the live webcam feed.
+3. **Face Recognition:** Compares the detected face with the trained face dataset.
+4. **Liveness Verification:** Checks eye blinking to ensure that a real person is present.
+5. **Identity Verification:** Identifies the registered person after successful recognition.
+6. **Attendance Marking:** Records the person's name, date, and time in a CSV file.
 
-4. Activate it:
 
-```powershell
-.venv\Scripts\Activate.ps1
-```
 
-5. Install dependencies:
+## 📊 Attendance Records
 
-```bash
-pip install -r requirements.txt
-```
+The system automatically generates CSV attendance files containing:
 
-## Run the Project
+- Student/Employee Name
+- Attendance Date
+- Attendance Time
 
-```bash
-python attendance.py
-```
+## 🔐 Security and Reliability
 
-## Author
+The integration of face recognition and blink-based liveness detection provides an additional layer of security by reducing the possibility of attendance fraud using static photographs.
+
+## 🔮 Future Improvements
+
+- Integration with a MySQL database.
+- Web-based attendance dashboard.
+- Email notifications for attendance updates.
+- Advanced anti-spoofing techniques.
+- Cloud-based attendance management.
+- Multi-camera support.
+
+👨‍💻 Author
 Manoj Paliwal
+
+GitHub: manojpaliwal0153
+
+⭐ If you find this project useful, don't forget to give it a star!
